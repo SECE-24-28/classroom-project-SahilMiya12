@@ -5,8 +5,8 @@ const PostionComponent = () => {
     <PostionStyle>
       <div className="element"></div>
       <div className="element__one"></div>
-      <div className="element__one"></div>
-      <div className="element__one"></div>
+      <div className="element__two"></div>
+      <div className="element__three"></div>
       <div className="element__one"></div>
       <div className="element__one"></div>
       <div className="element__one"></div>

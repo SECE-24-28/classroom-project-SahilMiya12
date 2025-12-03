@@ -16,6 +16,20 @@ export const PostionStyle = styled.div`
     background-color: green;
     margin-top: 20px;
   }
+
+  .element__two {
+    width: 300px;
+    height: 300px;
+    background-color: blue;
+    margin-top: 20px;
+  }
+    .element__three {
+    width: 300px;
+    height: 300px;
+    background-color: purple;
+    margin-top: 20px;
+  }
+
   .square {
     width: 1000px;
     height: 1000px;
@@ -23,11 +37,11 @@ export const PostionStyle = styled.div`
     // position: absolute;
   }
   .square__element {
-    background-color: yellow;
+    background-color: black;
     width: 200px;
     height: 200px;
     position: relative;
-    left: 1000px;
-    top: 100px;
+    left: 400px;
+    top: 400px;
   }
 `;
