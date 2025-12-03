@@ -4,6 +4,7 @@ import HelloWorldComponent from "./hello-world/hello-world-component";
 import LeadersTomorrowComponent from "./leaders-tomorrow/leaders-tomorrow-component";
 import SymbolOfExcellenceComponent from "./symbol-of-excellence/symbol-of-excellence-component";
 import PostionComponent from "./positioning/position-component";
+import TrustedByComponent from "./trusted-by/trusted-by-component";
 
 function App() {
   return (
@@ -12,7 +13,8 @@ function App() {
       {/* <FlexBoxComponent /> */}
       {/* <LeadersTomorrowComponent /> */}
       {/* <SymbolOfExcellenceComponent /> */}
-      <PostionComponent />
+      {/* <PostionComponent /> */}
+      <TrustedByComponent />
     </div>
   );
 }
