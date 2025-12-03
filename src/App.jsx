@@ -1,9 +1,14 @@
 import "./App.css";
+import FlexBoxComponent from "./flex-box/flex-box-component";
 import HelloWorldComponent from "./hello-world/hello-world-component";
-import Table from "./hello-world/table";
+import Component2 from "./hello-world/component2.jsx";
+
 function App() {
   return (
-    <Table/>
+    <div>
+      {/* <HelloWorldComponent /> */}
+      <Component2/>
+    </div>
   );
 }
 

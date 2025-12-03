@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background: #ffffff;
+}
+
+.hero-section {
+  text-align: center;
+  padding: 50px 10%;
+}
+
+.main-title {
+  font-size: 55px;
+  font-weight: 800;
+  color: #fa2323;
+  margin-bottom: 20px;
+}
+
+.sub-title {
+  font-size: 26px;
+  line-height: 1.4;
+  margin-bottom: 35px;
+}
+
+.bold-text {
+  font-weight: 700;
+  color: #000;
+}
+
+.pink-text {
+  color: #ff8ea5;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.description {
+  font-size: 18px;
+  color: #5a6771;
+  line-height: 1.8;
+  max-width: 850px;
+  margin: 0 auto 40px auto;
+}
+
+.description .link {
+  color: #4267b2;
+  text-decoration: underline;
+  margin: 0 3px;
+}
+
+.button-row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.btn-light {
+  padding: 12px 28px;
+  font-size: 17px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  background: #fafafa;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-light:hover {
+  background: #e8e8e8;
+}
+
+.btn-primary {
+  padding: 12px 28px;
+  font-size: 17px;
+  border: none;
+  border-radius: 10px;
+  background: #ff4b4b;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #e63939;
+}

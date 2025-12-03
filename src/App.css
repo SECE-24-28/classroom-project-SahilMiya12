@@ -41,4 +41,48 @@
   color: #888;
 } */
 
+/* 
+---------------------------------------
+.form-container {
+  width: 400px;       
+  margin: 50px auto;
+  padding: 30px;       
+  border: 1px solid #e6dada;
+  border-radius: 20px;
+  background-color: #f9f9f9;
+}
 
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 20px;   
+  font-weight: bold;
+  font-size: 18px;      
+}
+
+input {
+  padding: 10px;         
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;       
+  width: 100%;            
+  box-sizing: border-box; 
+}
+
+button {
+  padding: 12px;
+  font-size: 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+} */

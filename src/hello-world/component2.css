@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background: #ffffff;
+}
+
+.hero-section {
+  text-align: center;
+  padding: 50px 10%;
+}
+
+
+.main-title {
+  font-size: 40px;
+  font-weight: 800;
+  color: #010101;
+  margin-bottom: 20px;
+}
+
+.description{
+    font-size: 18px;
+    color: #5a6771;
+    line-height: 1.8;
+    max-width: 850px;
+    margin: 0 auto 40px auto;
+}
+
+
+.two-titles-row {
+  display: flex;
+  justify-content: space-between;   
+  align-items: center;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+
+.yellow-text {
+  color: #ffea00;
+  font-weight: 700;
+  font-size: 28px;
+}
+
+
+.sky-text {
+  color: #2f8d9f;
+  font-weight: 700;
+  font-size: 28px;
+  text-align: right;
+}
+
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+.vertical-line {
+  width: 2px;
+  background: #ccc;
+  flex-shrink: 0;
+  height: 100%;
+  min-height: 180px; 
+}
+.text1 {
+  width: 50%;
+  color: #969da5;
+  text-align: left;
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+
+.text2 {
+  width: 50%;
+  color: #969da5;
+  text-align: right;
+  line-height: 1.6;
+  font-size: 18px;
+}
