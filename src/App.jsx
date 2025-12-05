@@ -5,6 +5,8 @@ import LeadersTomorrowComponent from "./leaders-tomorrow/leaders-tomorrow-compon
 import SymbolOfExcellenceComponent from "./symbol-of-excellence/symbol-of-excellence-component";
 import PostionComponent from "./positioning/position-component";
 import TrustedByComponent from "./trusted-by/trusted-by-component";
+import ImpactComponent from "./impact/impact-component";
+import OurPromiseComponent from "./our-promise/our-promise-component";
 
 function App() {
   return (
@@ -14,7 +16,9 @@ function App() {
       {/* <LeadersTomorrowComponent /> */}
       {/* <SymbolOfExcellenceComponent /> */}
       {/* <PostionComponent /> */}
-      <TrustedByComponent />
+      {/* <TrustedByComponent /> */}
+      {/* <ImpactComponent /> */}
+      {OurPromiseComponent}
     </div>
   );
 }
