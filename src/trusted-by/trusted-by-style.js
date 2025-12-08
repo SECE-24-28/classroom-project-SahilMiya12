@@ -1,57 +1,159 @@
 import styled from "styled-components";
 export const TrustedByStyle = styled.div`
-  /* display: flex;
-  flex-direction: column;
-  align-items: center; */
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  height: 100vh;
+  .box {
+    //  position: absolute;
+    position: relative;
+    background-color: white;
+    text-align: center;
+    //box-shadow: 2px 2px 5px 0px rgba(0, 0, 0, 0.3);
+    padding: 0.8rem;
+    border-radius: 10px;
+    z-index: 2;
+  }
 
-  h1 {
+  .box__content {
+    position: relative;
+    padding: 1rem;
     text-align: center;
-    margin-bottom: 50px;
-  }
-  .parent {
-    display: flex;
-    justify-content: space-evenly;
-    //gap: 100px;
-  }
-  .numbers {
-    text-align: center;
-    font-size: 40px;
-    font-weight: 700;
-    color: grey;
-  }
-  .details {
-    text-align: center;
-    font-size: 20px;
-    color: grey;
-    font-weight: 500;
-  }
-  .child {
+    background-color: pink;
+    border-radius: 10px;
     display: flex;
     flex-direction: column;
-    align-items: center;
     justify-content: center;
-    border-radius: 10px;
-    padding: 1rem;
-    box-shadow: 2px 2px 5px 0px rgba(0, 0, 0, 0.3);
     width: 230px;
     height: 200px;
   }
+  .box__color {
+    border-radius: 10px;
+    height: 50%;
+    width: 100%;
+    z-index: -1;
+    left: 0px;
+    right: 0px;
+    position: absolute;
+    top: initial;
+    bottom: 0px;
+    background-color: aqua;
+  }
+  .value {
+    font-size: 40px;
+    font-weight: 700;
+    color: gray;
+  }
+  .name {
+    font-size: 20px;
+    font-weight: 500;
+    color: gray;
+  }
+  .circular__parent1 {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.4rem;
+    translate: -50% -50%;
+  }
+  .circle1 {
+    width: 70px;
+    height: 70px;
+    padding: 0.4rem;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
 
-   .child:nth-child(1) {
-  border-bottom: 15px solid #00C5BE; 
+  .circular__parent2 {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: #00BDED;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.4rem;
+    translate: -50% -50%;
+  }
+  .circle2 {
+    width: 70px;
+    height: 70px;
+    padding: 0.4rem;
+    border-radius: 50%;
+    background-color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .circular__parent3 {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.4rem;
+    translate: -50% -50%;
+  }
+  .circle3 {
+    width: 70px;
+    height: 70px;
+    padding: 0.4rem;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .circular__parent4 {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.4rem;
+    translate: -50% -50%;
+  }
+  .circle4 {
+    width: 70px;
+    height: 70px;
+    padding: 0.4rem;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+  .container {
+  display: flex;
+  gap: 2rem; /* space between boxes */
 }
 
-.child:nth-child(2) {
-  border-top: 15px solid #00BDEB;  
-  border-right: 15px solid #00BDEB;  
-  border-left: 15px solid #00BDEB;
-}
- 
-.child:nth-child(3) {
-  border-bottom: 15px solid #F3B04F;
-}
 
-  .child:nth-child(4) {
-  border-top: 15px solid #FA3F46; 
-}
 `;

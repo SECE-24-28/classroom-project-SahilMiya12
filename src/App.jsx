@@ -1,12 +1,12 @@
 import "./App.css";
 import FlexBoxComponent from "./flex-box/flex-box-component";
+import FlexWrapComponent from "./flex-wrap/flex-wrap-component";
 import HelloWorldComponent from "./hello-world/hello-world-component";
 import LeadersTomorrowComponent from "./leaders-tomorrow/leaders-tomorrow-component";
-import SymbolOfExcellenceComponent from "./symbol-of-excellence/symbol-of-excellence-component";
+import OurPromisesComponent from "./our-promises/our-promises";
 import PostionComponent from "./positioning/position-component";
-import TrustedByComponent from "./trusted-by/trusted-by-component";
-import ImpactComponent from "./impact/impact-component";
-import OurPromiseComponent from "./our-promise/our-promise-component";
+import SymbolOfExcellenceComponent from "./symbol-of-excellence/symbol-of-excellence-component";
+import TrustedbyComponent from "./trusted-by/trusted-by-component";
 
 function App() {
   return (
@@ -16,9 +16,9 @@ function App() {
       {/* <LeadersTomorrowComponent /> */}
       {/* <SymbolOfExcellenceComponent /> */}
       {/* <PostionComponent /> */}
-      {/* <TrustedByComponent /> */}
-      {/* <ImpactComponent /> */}
-      {OurPromiseComponent}
+      {/* <TrustedbyComponent /> */}
+      {/* <FlexWrapComponent /> */}
+      <OurPromisesComponent />
     </div>
   );
 }
