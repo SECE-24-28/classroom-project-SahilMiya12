@@ -1,7 +1,11 @@
+//props
+//react router dom
+//useState and useEffect
+//
 import {
   faLaptopCode,
   faMobile,
-  faNetworkWired,
+ // faNetworkWired,
   faPeopleGroup,
   faRightFromBracket,
   faShieldHalved,
