@@ -154,7 +154,7 @@ export const styles = {
   },
   
   submitButton: {
-    backgroundColor: "#502c2cff",
+    backgroundColor: "#e04141ff",
     color: "white",
     padding: "15px 40px",
     border: "none",

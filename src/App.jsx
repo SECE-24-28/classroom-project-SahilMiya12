@@ -15,6 +15,10 @@ import UseStateComponent from "./usestate-1st/use-state-component";
 import UsestateformComponent from "./use-state-form/use-state-form-component";
 import AdditionOperationComponent from "./addition-operation-in-state/addition-operation-component";
 import Signup from "./signup/signup-component";
+import FetchApiComponent from "./fetch-api/fetch-api-component";
+import UseEffectComponent from "./use-effect-practice/use-effect-practice";
+import UseEffectPracticeTwo from "./use-effect-practice/use-effect-practice-2";
+import UseEffectPracticeThree from "./use-effect-practice/use-effect-practice-3";
 
 
 function App() {
@@ -58,6 +62,10 @@ function App() {
         <Route path="/use-state-form" element={<UsestateformComponent />} />
         <Route path="/addition-operation" element={<AdditionOperationComponent />} />
         <Route path ="/signup" element={<Signup/>}/>
+        <Route path="/api-fetch" element={<FetchApiComponent />} />
+        <Route path="/use-effect-practice" element={<UseEffectComponent />} />
+        <Route path="/use-effect-practice-2" element={<UseEffectPracticeTwo />} />
+        <Route path="/use-effect-practice-3" element={<UseEffectPracticeThree />} />
       </Routes>
     </div>
   );
