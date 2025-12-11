@@ -19,6 +19,8 @@ import FetchApiComponent from "./fetch-api/fetch-api-component";
 import UseEffectComponent from "./use-effect-practice/use-effect-practice";
 import UseEffectPracticeTwo from "./use-effect-practice/use-effect-practice-2";
 import UseEffectPracticeThree from "./use-effect-practice/use-effect-practice-3";
+import SignupFormComponent from "./signup-form-api/signup-form-component";
+import UserFetchViaEmail from "./user-fetch-via-email/user-fetch-via-email";
 
 
 function App() {
@@ -52,9 +54,9 @@ function App() {
         <Route path="/" element={<TrustedbyComponent />} />
 
         {/* <Route path="/leetcode/*" element={<HelloWorldComponent />}>
-          <Route index element={<IndexPage />} />
+          <Route index element={<IndexPage />} /> 
           <Route path="trusted-by" element={<TrustedbyComponent />} />
-          <Route path="our-promise" element={<OurPromisesComponent />} />
+           <Route path="our-promise" element={<OurPromisesComponent />} />
         </Route> */}
         <Route path="/leetcode/:id" element={<SymbolOfExcellenceComponent />} />
         <Route path="*" element={<FourOFourComponent />} />
@@ -66,6 +68,8 @@ function App() {
         <Route path="/use-effect-practice" element={<UseEffectComponent />} />
         <Route path="/use-effect-practice-2" element={<UseEffectPracticeTwo />} />
         <Route path="/use-effect-practice-3" element={<UseEffectPracticeThree />} />
+         <Route path="/signup-form" element={<SignupFormComponent />} />
+          <Route path="/user-fetch-path" element={<UserFetchViaEmail />} />
       </Routes>
     </div>
   );
